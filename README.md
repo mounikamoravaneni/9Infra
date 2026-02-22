@@ -35,8 +35,8 @@ Download now and transform the way you manage construction projects!
 <img width="230" height="512" alt="image" src="https://github.com/user-attachments/assets/288aeed3-4f52-4211-840c-e805f93e0890" />
 <img width="230" height="512" alt="image" src="https://github.com/user-attachments/assets/ba3725de-8324-4cb7-a24b-31238be149ec" />
 <img width="230" height="512" alt="image" src="https://github.com/user-attachments/assets/8a7067e5-a410-4b4f-a7a7-e7959add368b" />
-<img width="230" height="512" alt="image" src="https://github.com/user-attachments/assets/7b2bd76f-fe1a-4f29-8708-32926136ce17" />
-  <img width="230" height="512" alt="image" src="https://github.com/user-attachments/assets/7b2bd76f-fe1a-4f29-8708-32926136ce17" />
+<img width="230" height="512" alt="image" src="https://github.com/user-attachments/assets/fbacd166-e08c-4b4b-ace7-7995862883c0" />
+
 
 # Play store link
 https://play.google.com/store/apps/details?id=com.wingspan.nineplusinfra&hl=en_IN
